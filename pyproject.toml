@@ -1,0 +1,24 @@
+[project]
+name = "obsidian-base-query"
+version = "0.1.0"
+description = "Run one Obsidian .base view from the command line"
+readme = "README.md"
+authors = [
+    { name = "Hermes Agent", email = "hermes@nousresearch.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+base-query = "obsidian_base_query.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.11.26,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
